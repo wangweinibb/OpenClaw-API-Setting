@@ -1,0 +1,26 @@
+{
+  "name": "openclaw-api-setting",
+  "version": "1.0.0",
+  "description": "OpenClaw API模型配置管理系统 - 管理AI模型供应商和配置OpenClaw默认模型",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js"
+  },
+  "keywords": [
+    "openclaw",
+    "ai",
+    "api",
+    "model",
+    "chatgpt",
+    "configuration"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6",
+    "cors": "^2.8.5",
+    "axios": "^1.6.0"
+  }
+}
